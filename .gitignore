@@ -127,3 +127,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Windows virtual environment created in the repository folder
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
